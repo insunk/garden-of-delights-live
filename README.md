@@ -20,7 +20,7 @@ Add `&seed=7` to a view link to fix the random seed.
 
 All five views read one shared file in this repository: `exhibition-preset.json`.
 
-1. Open the studio link, adjust the parameters, and in the Presets panel export the preset to a file.
+1. Open the studio link, adjust the parameters, and in the Presets panel press "export current settings as file".
 2. Rename the downloaded file to `exhibition-preset.json`.
 3. On this repository's GitHub page: Add file > Upload files, drop the file in, Commit changes (it replaces the old one).
 4. Wait about one to two minutes for GitHub Pages to publish, then reload each view (Ctrl+Shift+R).
