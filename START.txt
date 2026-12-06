@@ -1,0 +1,21 @@
+THE GARDEN OF DELIGHTS - offline exhibition package
+
+Needs: a computer with a recent Chrome and Python 3. No internet needed.
+
+1. Open a terminal in this folder and run:
+       python3 -m http.server 8000
+   (Windows: py -m http.server 8000)
+2. Open one Chrome window per screen, fullscreen (F11):
+       Entrance wall (Paradise)      http://localhost:8000/?surface=wall
+       Cube side 1 (Punishment)      http://localhost:8000/?surface=cube4
+       Cube side 2 (Observation)     http://localhost:8000/?surface=cube1
+       Cube side 3 (Prediction)      http://localhost:8000/?surface=cube2
+       Cube side 4 (Reward)          http://localhost:8000/?surface=cube3
+   All five in one window:           http://localhost:8000/
+   Studio (editor):                  http://localhost:8000/studio.html
+
+Settings: every view reads exhibition-preset.json in this folder (the "Exhibition" preset).
+ - Slow wall camera movement: replace it with a copy of exhibition-preset-camera-wander.json.
+ - Approved original artwork: delete or rename exhibition-preset.json.
+Each view picks a new random seed on every start; add &seed=7 to a link to fix it.
+The work runs indefinitely; there is nothing to restart or loop.

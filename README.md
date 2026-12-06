@@ -1,2 +1,3 @@
-# garden-of-delights-live
-The Garden of Delights: built files for the live generative exhibition views (GitHub Pages)
+# The Garden of Delights: live exhibition views
+
+Built files only, for the real-time generative exhibition views. See START.txt for running the same files offline.

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Garden of Delights</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #020808; overflow: hidden; color: #cfe; font: 12px/1.4 ui-monospace, monospace; }
+  #app { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; }
+  canvas.stage { max-width: 100vw; max-height: 100vh; width: 100%; height: 100%; object-fit: contain; display: block; }
+  body.overview { overflow: auto; }
+  body.overview #app { display: block; height: auto; padding: 12px; box-sizing: border-box; }
+  .tile { position: relative; }
+  .tile iframe { border: 0; width: 100%; display: block; background: #000; }
+  .tile.wall iframe { aspect-ratio: 8640 / 2448; }
+  .tile.cube iframe { aspect-ratio: 1; }
+  .tile a { color: #9cc; text-decoration: none; display: block; padding: 4px 0 10px; }
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .note { opacity: .6; }
+</style>
+  <script type="module" crossorigin src="./assets/main-C5UN0tLE.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/presets-TO2pfRt5.js">
+</head>
+<body>
+<div id="app"></div>
+</body>
+</html>
